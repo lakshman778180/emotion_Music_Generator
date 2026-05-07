@@ -166,16 +166,6 @@ emotion-music-project/
 
 ---
 
-## 🏆 Resume Mein Kaise Likhein
 
-```
-Emotion-Based Real-Time Music Generator (Python, Flask, DeepFace, Tone.js)
-• Developed an AI system that detects facial emotions using DeepFace (CV model) 
-  and generates context-appropriate music in real-time using Tone.js
-• Achieved <1s latency emotion-to-music pipeline using MJPEG streaming
-• Implemented 7-class emotion classification with confidence scoring
-```
-
----
 
 Made with ❤️ | AI + Music = Magic 🎵
